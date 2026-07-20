@@ -1,5 +1,5 @@
 <p align="center">
-  <img src= "https://media.gifdb.com/blue-butterfly-flying-iwov8j9w2xdmugkk.gif" width:"100%">
+  <img src= "https://media.tenor.com/kC5C2jxymcIAAAAM/butterfly-blue.gif" width:"300%">
   </p> 
 
   
@@ -18,10 +18,15 @@ sejam bem-vindos ao meu perfil,atualmento estou no ensino medio,cursando informa
 - Desenvolvimento Web
 - Desenvolvimento de software
 
-<div align= "center">
-<img src= ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<div align= "">
+<img src="https://media.tenor.com/U2JgCHsRh04AAAAi/butterfly-blue.gif"</div>
 
-  
+ <div align="center">
+ <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brunawaltrick46-droid&theme=react">
+ <img src= "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=brunawaltrick46-droid&theme=react"> 
+ <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/36e6eef9-da87-4cb4-8224-2628bb1fe497" />
+ <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/4c0dcb8b-5e4b-4867-9f79-f7e90625d130" />
+</div>
 
 
 # 💻 Aprendendo
